@@ -1,0 +1,23 @@
+# Entornos virtuales de Python
+.venv/
+venv/
+
+# Cache de Python
+__pycache__/
+*.pyc
+
+# Variables de entorno / secretos
+.env
+.env_back
+.env.*
+
+# Datos de la base de datos local (volumen de docker-compose)
+db/
+
+# Frontend (si se agrega Node más adelante)
+node_modules/
+
+# Sistema operativo / editores
+.DS_Store
+.vscode/
+.idea/
